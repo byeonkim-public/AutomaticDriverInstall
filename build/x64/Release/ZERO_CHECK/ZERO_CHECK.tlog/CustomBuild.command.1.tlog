@@ -1,0 +1,10 @@
+^D:\DEVELOP\AI_DEV\BUILD\CMAKEFILES\C5ACFFB148FC40AC8CAD58620EFF75D7\GENERATE.STAMP.RULE
+setlocal
+D:\develop\P4\dk\win\cmake\cmake-3.28.3-windows-x86_64\bin\cmake.exe -SD:/develop/ai_dev -BD:/develop/ai_dev/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/develop/ai_dev/build/AMDDriverFolderDropper.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

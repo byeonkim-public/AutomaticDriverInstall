@@ -1,0 +1,25 @@
+# CMake generation dependency list for this directory.
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeCInformation.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeCXXInformation.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeGenericSystem.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeRCInformation.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Compiler/MSVC-C.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Compiler/MSVC-CXX.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Compiler/MSVC.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/Windows-Initialize.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/Windows-MSVC-C.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/Windows-MSVC-CXX.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/Windows-MSVC.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/Windows.cmake
+D:/develop/P4/dk/win/cmake/cmake-3.28.3-windows-x86_64/share/cmake-3.28/Modules/Platform/WindowsPaths.cmake
+D:/develop/ai_dev/CMakeLists.txt
+D:/develop/ai_dev/build/CMakeFiles/3.28.3/CMakeCCompiler.cmake
+D:/develop/ai_dev/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake
+D:/develop/ai_dev/build/CMakeFiles/3.28.3/CMakeRCCompiler.cmake
+D:/develop/ai_dev/build/CMakeFiles/3.28.3/CMakeSystem.cmake
